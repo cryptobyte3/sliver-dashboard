@@ -3,3 +3,4 @@ tmp/
 vendor/
 app.local.js
 .idea
+config.bat
